@@ -362,8 +362,8 @@ textAt("LEAD STORY  /  MIDDLE EAST", 324, 192, 2, red);
 textAt("HORMUZ / IRAN BLOCKADE", 324, 222, 4.15, ink);
 rect(324, 266, 602, 3, gold);
 textAt("US DISABLED PALAU-FLAGGED M/V PACIFIC ARCHER", 324, 284, 2.05, muted);
-textAt("AS IT TRIED TO BREACH IRAN'S PORT BLOCKADE.", 324, 312, 2.05, muted);
-textAt("BRENT CRUDE ROSE TO ABOUT $94.61-$97.71.", 324, 340, 2.05, muted);
+textAt("AS IT TRIED TO BREACH THE US BLOCKADE OF IRAN'S PORTS.", 324, 312, 2.05, muted);
+textAt("BRENT CRUDE ROSE TO $94.61.", 324, 340, 2.05, muted);
 rect(324, 378, 602, 1, paleBlue);
 textAt("STRAIT OF HORMUZ REMAINS SHUT", 324, 386, 1.65, blue);
 
@@ -380,7 +380,7 @@ textAt("SPAIN VOTES SUNDAY", 174, 942, 1.75, ink);
 rect(387, 943, 3, 20, gold);
 textAt("EAST COAST POWER OUTAGES AFTER STORM", 412, 942, 1.85, ink);
 textAt("FRIDAY EDITION  /  27 NOVEMBER 2026", 42, 985, 1.65, muted);
-textAt("WORLD DESK  •  07 REPORTS", 729, 985, 1.65, muted);
+textAt("WORLD DESK  /  07 REPORTS", 729, 985, 1.65, muted);
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 fs.mkdirSync(outDir, { recursive: true });
